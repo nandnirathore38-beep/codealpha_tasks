@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Image Gallery</h1>
+    <p>Browse by category, click any picture to open it full screen, then use the arrows or your keyboard to move through the set.</p>
+</header>
+
+<nav class="filters" id="filters" aria-label="Categories"></nav>
+
+<main class="grid" id="grid"></main>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer">
+
+    <button class="close" id="close" aria-label="Close">&times;</button>
+
+    <button class="prev" id="prev" aria-label="Previous image">&#8249;</button>
+
+    <img id="lbImg" alt="">
+
+    <p id="lbCap"></p>
+
+    <button class="next" id="next" aria-label="Next image">&#8250;</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
